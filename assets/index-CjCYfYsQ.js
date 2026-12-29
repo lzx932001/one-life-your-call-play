@@ -32,10 +32,9 @@
         </button>`).join(``):n===2?`
       <p class="label">Gender</p>
       <div class="row">
-        ${ei(`gender`,`woman`,`Woman`,U.setup.gender===`woman`)}
         ${ei(`gender`,`man`,`Man`,U.setup.gender===`man`)}
-      </div>
-      <p class="hint">${U.setup.gender===`man`?`A man in this life dates women.`:`A woman in this life dates men.`}</p>`:Object.keys(v).map(e=>`
+        ${ei(`gender`,`woman`,`Woman`,U.setup.gender===`woman`)}
+      </div>`:Object.keys(v).map(e=>`
         <button class="choice ${U.setup.goal===e?`on`:``}" data-act="goal" data-id="${e}">
           <strong>${v[e].name}</strong>
           <span>${v[e].blurb}</span>
